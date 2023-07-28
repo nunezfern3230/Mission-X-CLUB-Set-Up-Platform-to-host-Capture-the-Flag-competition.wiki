@@ -2,3 +2,9 @@ Welcome to the MissionX-CLUB-Set-Up-Platform-to-host-Capture-the-Flag-competitio
 
 
 [FBCTF WIKI - FOR REFERENCE ](https://github.com/facebookarchive/fbctf.wiki.git)
+
+
+git@github.com:https://github.com/facebookarchive/fbctf.wiki.git
+
+git@github.com:facebookarchive/fbctf.wiki.git
+
