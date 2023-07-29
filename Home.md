@@ -12,35 +12,3 @@
 
 View the pages to the right for information on the platform.
 
-
-
-## Our purpose is to provide the opportunity to learn about cyber security and to share the knowledge with everyone.
-
-
-## We aim to:
-
-Provide an inclusive individual and team competitive sport experience.
-Create a fun, experiential learning opportunity where students demonstrate skills/knowledge sets.
-Promote proficiency for specific cyber skills.
-Prepare students for other cybersecurity exercises.
-Continue the acquisition of skills tied to curriculum, industry needs, and professional certifications.
-Enrich the classroom/training learning experience.
-Address the lack of qualified cybersecurity professionals nationally.
-Provide a mechanism by which participants can assess the effectiveness of their curriculum.
-
-### MEMBERSHIP
-
-### Eligibility:
-
-No skills required.
-All LA Mission students are welcome.
-Must be willing to participate in competition and exhibition events, online or in person.
-
-
-
-
-
-
-
-[FBCTF WIKI - FOR REFERENCE ](https://github.com/facebookarchive/fbctf.wiki.git)
-
