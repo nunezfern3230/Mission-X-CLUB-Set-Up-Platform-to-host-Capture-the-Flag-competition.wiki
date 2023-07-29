@@ -1,10 +1,8 @@
-[Mission-X Home](https://github.com/nunezfern3230/Mission-X-CLUB-Set-Up-Platform-to-host-Capture-the-Flag-competition/wiki)
+# [Welcome To The Mission-X Wiki | Home](https://github.com/nunezfern3230/Mission-X-CLUB-Set-Up-Platform-to-host-Capture-the-Flag-competition/wiki)
 
 
 [FBCTF Home](https://github.com/facebookarchive/fbctf/wiki)
 
-
-[Welcome to the FBCTF wiki!](https://github.com/facebookarchive/fbctf/wiki#welcome-to-the-fbctf-wiki)
 
 
 [Admin Guide](https://github.com/facebookarchive/fbctf/wiki/Admin-Guide)
