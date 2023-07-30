@@ -1,7 +1,7 @@
 # [Welcome To Mission-X Wiki | Home](https://github.com/nunezfern3230/Mission-X-CLUB-Set-Up-Platform-to-host-Capture-the-Flag-competition/wiki)
 
 
-[Who we are?]
+[Who we are?](https://github.com/nunezfern3230/Mission-X-CLUB-Set-Up-Platform-to-host-Capture-the-Flag-competition/wiki/Who-we-are)
 
 
 [FBCTF Home](https://github.com/facebookarchive/fbctf/wiki)
